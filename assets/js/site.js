@@ -44,6 +44,12 @@
     if (ids.indexOf(location.hash.slice(1)) > -1) show(location.hash.slice(1));
   }
 
+  // long lists: show the rest
+  $('[data-lm]').forEach(function (b) { b.addEventListener('click', function () {
+    var on = b.getAttribute('aria-expanded') !== 'true', x = $('[data-extra]', b.previousElementSibling);
+    x.forEach(function (l) { l.hidden = !on; }); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Less' : 'More...';
+  }); });
+
   // tabs
   var tabs = $('[role=tab]'), pick = function (t) { tabs.forEach(function (x) { var on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; d.getElementById(x.getAttribute('aria-controls')).hidden = !on; }); };
   tabs.forEach(function (t, i) { t.addEventListener('click', function () { pick(t); }); t.addEventListener('keydown', function (e) { var k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (k) { var n = tabs[(i + k + tabs.length) % tabs.length]; pick(n); n.focus(); } }); });

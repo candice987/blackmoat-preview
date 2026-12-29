@@ -3,7 +3,7 @@
 @font-face{font-family:"BM Times";src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),url(../fonts/tinos-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 /* 中文页：引号、破折号、省略号交给楷体，保持全角 */
 @font-face{font-family:"BM Times ZH";src:local("Times New Roman"),local("TimesNewRomanPSMT"),url(../fonts/tinos.woff2) format("woff2");font-display:swap;unicode-range:U+0020-02FF,U+2010-2013,U+2190-21FF}
-@font-face{font-family:"BM Kai";src:url(../fonts/kai.woff2?v=4129f7a3) format("woff2");font-display:swap}
+@font-face{font-family:"BM Kai";src:url(../fonts/kai.woff2?v=bc3908f6) format("woff2");font-display:swap}
 :root{--navy:#0D2457;--ink:#111827;--muted:#6B7280;--line:#E5E7EB;--wash:#F8FAFC;--on:#fff;--on2:#C3CCE0;--onl:rgba(255,255,255,.22);
 --kai:KaiTi,"\6977\4F53","Kaiti SC",STKaiti,"BM Kai";--f:"BM Times","Times New Roman",var(--kai),serif;--fs:1px;--b:700;--m:400;
 --pad:clamp(20px,5.2vw,84px);--sec:clamp(72px,8.6vw,136px);--hd:104px}
@@ -101,6 +101,7 @@ html[lang^=zh] .ph h1{font-size:clamp(34px,3.7vw,58px)}html[lang=en] .ph h1{font
 .dark+.flip .dark,.flip .dark{background:var(--wash);color:var(--ink)}.flip .steps li{border-color:#cfd4dc}.flip .steps b{color:var(--navy)}
 .two{display:grid;grid-template-columns:1fr 2fr;gap:28px clamp(32px,6vw,104px)}
 .lines{border-top:1px solid #cfd4dc}.big+.lines{margin-top:40px}.lines li{border-bottom:1px solid #cfd4dc;padding:18px 0;font:400 clamp(20px,1.6vw,25px)/1.4 var(--f);color:var(--navy)}
+.lm{display:block;border:0;background:none;padding:18px 0;cursor:pointer;color:var(--muted);font:400 clamp(20px,1.6vw,25px)/1.4 var(--f)}.lm:hover{color:var(--navy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .pend{border:1px dashed #aeb6c4;padding:36px 32px;color:var(--muted)}
 .cs article{display:grid;grid-template-columns:1fr 1.5fr;gap:12px clamp(32px,6vw,104px);border-top:1px solid #cfd4dc;padding:32px 0}.cs h3{font:400 clamp(21px,1.75vw,27px)/1.4 var(--f);color:var(--navy)}.cs p{color:#374151}
 .disc{background:var(--wash);padding:44px 0;font-size:calc(15px + var(--fs));line-height:1.75;color:var(--muted)}.disc h2{font:var(--b) calc(16px + var(--fs))/1.6 var(--f)!important;letter-spacing:0!important;color:var(--ink)}.disc p{max-width:60em}
