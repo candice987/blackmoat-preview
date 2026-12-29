@@ -3,7 +3,7 @@
 @font-face{font-family:"BM Times";src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),url(../fonts/tinos-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 /* 中文页：引号、破折号、省略号交给楷体，保持全角 */
 @font-face{font-family:"BM Times ZH";src:local("Times New Roman"),local("TimesNewRomanPSMT"),url(../fonts/tinos.woff2) format("woff2");font-display:swap;unicode-range:U+0020-02FF,U+2010-2013,U+2190-21FF}
-@font-face{font-family:"BM Kai";src:url(../fonts/kai.woff2?v=bc3908f6) format("woff2");font-display:swap}
+@font-face{font-family:"BM Kai";src:url(../fonts/kai.woff2?v=2f0907b4) format("woff2");font-display:swap}
 :root{--navy:#0D2457;--ink:#111827;--muted:#6B7280;--line:#E5E7EB;--wash:#F8FAFC;--on:#fff;--on2:#C3CCE0;--onl:rgba(255,255,255,.22);
 --kai:KaiTi,"\6977\4F53","Kaiti SC",STKaiti,"BM Kai";--f:"BM Times","Times New Roman",var(--kai),serif;--fs:1px;--b:700;--m:400;
 --pad:clamp(20px,5.2vw,84px);--sec:clamp(72px,8.6vw,136px);--hd:104px}
