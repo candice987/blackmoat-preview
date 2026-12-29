@@ -23,7 +23,7 @@ h3{font-size:calc(20px + var(--fs));font-weight:var(--b);line-height:1.4}
 p{text-wrap:pretty}img{display:block;max-width:100%;height:auto}a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--navy);outline-offset:4px}.dark :focus-visible,.ft :focus-visible{outline-color:#fff}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.hp{position:absolute!important;left:-9999px;width:1px!important;height:1px}
 .wrap{max-width:1500px;margin:0 auto;padding:0 var(--pad)}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:10px 16px}
 .dark{background:var(--navy);color:var(--on)}.wash{background:var(--wash)}

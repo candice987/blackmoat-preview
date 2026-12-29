@@ -57,7 +57,7 @@
       c.setAttribute('aria-invalid', !!m); if (sub) { msg.textContent = m; return !m; }
       var box = c.closest('.fld'), er = box.querySelector('.err'); if (!er) { er = d.createElement('p'); er.className = 'err'; er.id = c.id + '-e'; box.appendChild(er); c.setAttribute('aria-describedby', er.id); } er.textContent = m; return !m;
     };
-    var cs = $('input,select,textarea', f); cs.forEach(function (c) { c.addEventListener('blur', function () { if (c.value || c.getAttribute('aria-invalid') === 'true') check(c); }); });
+    var cs = $('input:not(.hp),select,textarea', f); cs.forEach(function (c) { c.addEventListener('blur', function () { if (c.value || c.getAttribute('aria-invalid') === 'true') check(c); }); });
     f.addEventListener('submit', function (e) {
       e.preventDefault(); var bad = cs.filter(function (c) { return !check(c); }); if (bad.length) return bad[0].focus();
       if (!BM.endpoint) { msg.textContent = T.off; return; }
